@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Assignment3</string>
+    <string name="alarm_set_for">Alarm set for %1$d:%2$s</string>
+    <string name="alarm_ringing">Alarm ringing!</string>
+    <string name="alarm_canceled">Alarm canceled</string>
+    <string name="last_alarm_was">Last alarm was set for %1$d:%2$s</string>
+</resources>
